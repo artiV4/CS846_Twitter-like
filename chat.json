@@ -1,0 +1,721 @@
+{
+  "requesterUsername": "artiV4",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/122134009",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "editor",
+  "requests": [
+    {
+      "requestId": "request_cd2e3779-c580-42ed-9267-48c868e916d5",
+      "message": {
+        "text": "",
+        "parts": []
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "textEditGroup",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/home/avishnya/Documents/W26/846/vibe-code/CS846_Twitter-like/microblogging-app/src/server/app.ts",
+            "external": "file:///home/avishnya/Documents/W26/846/vibe-code/CS846_Twitter-like/microblogging-app/src/server/app.ts",
+            "path": "/home/avishnya/Documents/W26/846/vibe-code/CS846_Twitter-like/microblogging-app/src/server/app.ts",
+            "scheme": "file"
+          },
+          "edits": [
+            [],
+            [
+              {
+                "text": "import express from 'express';",
+                "range": {
+                  "startLineNumber": 1,
+                  "startColumn": 1,
+                  "endLineNumber": 1,
+                  "endColumn": 31
+                }
+              }
+            ],
+            [
+              {
+                "text": "import bodyParser from 'body-parser';",
+                "range": {
+                  "startLineNumber": 2,
+                  "startColumn": 1,
+                  "endLineNumber": 2,
+                  "endColumn": 38
+                }
+              }
+            ],
+            [
+              {
+                "text": "import cors from 'cors';",
+                "range": {
+                  "startLineNumber": 3,
+                  "startColumn": 1,
+                  "endLineNumber": 3,
+                  "endColumn": 25
+                }
+              }
+            ],
+            [
+              {
+                "text": "// default-exported PrismaClient instance from ./db",
+                "range": {
+                  "startLineNumber": 4,
+                  "startColumn": 1,
+                  "endLineNumber": 4,
+                  "endColumn": 30
+                }
+              }
+            ],
+            [
+              {
+                "text": "import prisma from './db';",
+                "range": {
+                  "startLineNumber": 5,
+                  "startColumn": 1,
+                  "endLineNumber": 5,
+                  "endColumn": 31
+                }
+              }
+            ],
+            [
+              {
+                "text": "// routes is a setup function that expects the express app",
+                "range": {
+                  "startLineNumber": 6,
+                  "startColumn": 1,
+                  "endLineNumber": 6,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "import setupRoutes from './routes';",
+                "range": {
+                  "startLineNumber": 7,
+                  "startColumn": 1,
+                  "endLineNumber": 7,
+                  "endColumn": 23
+                }
+              }
+            ],
+            [
+              {
+                "text": "",
+                "range": {
+                  "startLineNumber": 8,
+                  "startColumn": 1,
+                  "endLineNumber": 8,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "const app = express();",
+                "range": {
+                  "startLineNumber": 9,
+                  "startColumn": 1,
+                  "endLineNumber": 9,
+                  "endColumn": 39
+                }
+              }
+            ],
+            [
+              {
+                "text": "",
+                "range": {
+                  "startLineNumber": 10,
+                  "startColumn": 1,
+                  "endLineNumber": 10,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "const PORT = process.env.PORT || 5000;",
+                "range": {
+                  "startLineNumber": 11,
+                  "startColumn": 1,
+                  "endLineNumber": 11,
+                  "endColumn": 14
+                }
+              }
+            ],
+            [
+              {
+                "text": "",
+                "range": {
+                  "startLineNumber": 12,
+                  "startColumn": 1,
+                  "endLineNumber": 12,
+                  "endColumn": 17
+                }
+              }
+            ],
+            [
+              {
+                "text": "// Middleware",
+                "range": {
+                  "startLineNumber": 13,
+                  "startColumn": 1,
+                  "endLineNumber": 13,
+                  "endColumn": 25
+                }
+              }
+            ],
+            [
+              {
+                "text": "app.use(cors());",
+                "range": {
+                  "startLineNumber": 14,
+                  "startColumn": 1,
+                  "endLineNumber": 14,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "app.use(express.json());",
+                "range": {
+                  "startLineNumber": 15,
+                  "startColumn": 1,
+                  "endLineNumber": 15,
+                  "endColumn": 27
+                }
+              }
+            ],
+            [
+              {
+                "text": "",
+                "range": {
+                  "startLineNumber": 16,
+                  "startColumn": 1,
+                  "endLineNumber": 16,
+                  "endColumn": 13
+                }
+              }
+            ],
+            [
+              {
+                "text": "// Connect to the database",
+                "range": {
+                  "startLineNumber": 17,
+                  "startColumn": 1,
+                  "endLineNumber": 17,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "prisma.$connect()",
+                "range": {
+                  "startLineNumber": 18,
+                  "startColumn": 1,
+                  "endLineNumber": 18,
+                  "endColumn": 17
+                }
+              }
+            ],
+            [
+              {
+                "text": "  .then(() => console.log('Database connected'))",
+                "range": {
+                  "startLineNumber": 19,
+                  "startColumn": 1,
+                  "endLineNumber": 19,
+                  "endColumn": 27
+                }
+              }
+            ],
+            [
+              {
+                "text": "  .catch((err) => {",
+                "range": {
+                  "startLineNumber": 20,
+                  "startColumn": 1,
+                  "endLineNumber": 20,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "    console.error('Database connection error', err);",
+                "range": {
+                  "startLineNumber": 21,
+                  "startColumn": 1,
+                  "endLineNumber": 21,
+                  "endColumn": 20
+                }
+              }
+            ],
+            [
+              {
+                "text": "    process.exit(1);",
+                "range": {
+                  "startLineNumber": 22,
+                  "startColumn": 1,
+                  "endLineNumber": 22,
+                  "endColumn": 25
+                }
+              }
+            ],
+            [
+              {
+                "text": "  });",
+                "range": {
+                  "startLineNumber": 23,
+                  "startColumn": 1,
+                  "endLineNumber": 23,
+                  "endColumn": 66
+                }
+              }
+            ],
+            [
+              {
+                "text": "",
+                "range": {
+                  "startLineNumber": 24,
+                  "startColumn": 1,
+                  "endLineNumber": 24,
+                  "endColumn": 4
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n// Set up routes (pass app into the setup)",
+                "range": {
+                  "startLineNumber": 25,
+                  "startColumn": 1,
+                  "endLineNumber": 25,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\nsetupRoutes(app);",
+                "range": {
+                  "startLineNumber": 26,
+                  "startColumn": 1,
+                  "endLineNumber": 26,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n",
+                "range": {
+                  "startLineNumber": 27,
+                  "startColumn": 1,
+                  "endLineNumber": 27,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n// Start the server",
+                "range": {
+                  "startLineNumber": 28,
+                  "startColumn": 1,
+                  "endLineNumber": 28,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\nconst server = app.listen(PORT, () => {",
+                "range": {
+                  "startLineNumber": 29,
+                  "startColumn": 1,
+                  "endLineNumber": 29,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n    console.log(`Server is running on http://localhost:${PORT}`);",
+                "range": {
+                  "startLineNumber": 30,
+                  "startColumn": 1,
+                  "endLineNumber": 30,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n});",
+                "range": {
+                  "startLineNumber": 31,
+                  "startColumn": 1,
+                  "endLineNumber": 31,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n",
+                "range": {
+                  "startLineNumber": 32,
+                  "startColumn": 1,
+                  "endLineNumber": 32,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n// graceful shutdown",
+                "range": {
+                  "startLineNumber": 33,
+                  "startColumn": 1,
+                  "endLineNumber": 33,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\nprocess.on('SIGINT', async () => {",
+                "range": {
+                  "startLineNumber": 34,
+                  "startColumn": 1,
+                  "endLineNumber": 34,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n  console.log('Shutting down...');",
+                "range": {
+                  "startLineNumber": 35,
+                  "startColumn": 1,
+                  "endLineNumber": 35,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n  await prisma.$disconnect();",
+                "range": {
+                  "startLineNumber": 36,
+                  "startColumn": 1,
+                  "endLineNumber": 36,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n  server.close(() => process.exit(0));",
+                "range": {
+                  "startLineNumber": 37,
+                  "startColumn": 1,
+                  "endLineNumber": 37,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n});",
+                "range": {
+                  "startLineNumber": 38,
+                  "startColumn": 1,
+                  "endLineNumber": 38,
+                  "endColumn": 1
+                }
+              }
+            ],
+            []
+          ],
+          "done": true
+        }
+      ],
+      "responseId": "response_323dfa93-f21d-434d-8511-9293087b19fa",
+      "isCanceled": false,
+      "contentReferences": [],
+      "codeCitations": [],
+      "timestamp": 1768328754283
+    },
+    {
+      "requestId": "request_674c3dcf-c426-4d95-935d-c8e1624fd1d8",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 56
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 57
+            },
+            "text": "vscode copilot is not showing export all history as json",
+            "kind": "text"
+          }
+        ],
+        "text": "vscode copilot is not showing export all history as json"
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Refining question to improve search accuracy.",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Refining question to improve search accuracy.",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "invocationMessage": "Using \"Search Extensions\"",
+          "isConfirmed": true,
+          "isComplete": true,
+          "resultDetails": {
+            "input": "{\"keywords\":[\"GitHub Copilot\",\"Copilot Chat\"],\"category\":\"Chat\"}",
+            "output": [
+              {
+                "type": "embed",
+                "isText": true,
+                "value": "[\"github.copilot\",\"github.copilot-chat\",\"continue.continue\",\"ms-azuretools.vscode-azure-github-copilot\",\"vscjava.migrate-java-to-azure\",\"intellsmi.comment-translate\",\"vscjava.vscode-java-upgrade\",\"sixth.sixth-ai\",\"kodu-ai.claude-dev-experimental\",\"ms-dotnettools.vscode-dotnet-modernize\",\"mongodb.mongodb-vscode\",\"keploy.keployio\",\"augment.vscode-augment\",\"kilocode.kilo-code\",\"ms-azuretools.vscode-azure-mcp-server\",\"supermaven.supermaven\"]"
+              }
+            ]
+          },
+          "toolCallId": "23de969b-329d-493e-8fe9-bf1e36117163",
+          "toolId": "vscode_searchExtensions_internal"
+        },
+        {
+          "value": "1. Confirm the Copilot / Copilot Chat extensions are installed and enabled; search the marketplace for \"github copilot-chat\".\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "command",
+          "command": {
+            "$ident": "workbench.extensions.search /2092",
+            "id": "__vsc50ff4e6a-9445-4529-b6ef-a249f981a0cb",
+            "title": "Search Extension Marketplace",
+            "arguments": [
+              "workbench.extensions.search /2092"
+            ]
+          }
+        },
+        {
+          "value": "2. Try the \"Export All as Archive...\" command (exports prompt archive). If it’s missing, run it from the Command Palette.\n\n```json\n[\n\t{\n\t\t\"type\": \"command\",\n\t\t\"details\": {\n\t\t\t\"key\": \"github.copilot.chat.debug.exportPromptArchive\"\n\t\t}\n\t}\n]\n```\n3. If the export command still doesn't appear, enable the Copilot debug command feature (some export/debug commands are behind this setting).\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "command",
+          "command": {
+            "$ident": "workbench.action.openSettings /2093",
+            "id": "__vsc50ff4e6a-9445-4529-b6ef-a249f981a0cb",
+            "title": "Show in Settings Editor",
+            "arguments": [
+              "workbench.action.openSettings /2093"
+            ]
+          }
+        },
+        {
+          "value": "4. To export a single chat as JSON, use the built-in chat export command.\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "command",
+          "command": {
+            "$ident": "workbench.action.quickOpen /2094",
+            "id": "__vsc50ff4e6a-9445-4529-b6ef-a249f981a0cb",
+            "title": "Show in Command Palette",
+            "arguments": [
+              "workbench.action.quickOpen /2094"
+            ]
+          }
+        },
+        {
+          "value": "5. If enabling the setting and running the commands didn’t help: update/reload the Copilot extensions, restart VS Code, and try the commands again. If needed, search the marketplace for Copilot-related extensions to reinstall or check changelogs.\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "command",
+          "command": {
+            "$ident": "workbench.extensions.search /2095",
+            "id": "__vsc50ff4e6a-9445-4529-b6ef-a249f981a0cb",
+            "title": "Search Extension Marketplace",
+            "arguments": [
+              "workbench.extensions.search /2095"
+            ]
+          }
+        }
+      ],
+      "responseId": "response_f896167e-e6ff-4ebe-8782-752a32b4a39a",
+      "result": {
+        "timings": {
+          "firstProgress": 55478,
+          "totalElapsed": 60434
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "[\n\t{\n\t\t\"type\": \"command\",\n\t\t\"details\": {\n\t\t\t\"key\": \"github.copilot.chat.debug.exportPromptArchive\"\n\t\t}\n\t}\n]\n",
+              "language": "json",
+              "markdownBeforeBlock": "1. Confirm the Copilot / Copilot Chat extensions are installed and enabled; search the marketplace for \"github copilot-chat\".\n2. Try the \"Export All as Archive...\" command (exports prompt archive). If it’s missing, run it from the Command Palette.\n\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "",
+              "toolCalls": [
+                {
+                  "name": "vscode_searchExtensions_internal",
+                  "arguments": "{\"keywords\":[\"GitHub Copilot\",\"Copilot Chat\"], \"category\":\"Chat\"}",
+                  "id": "call_T8FtPrr1bzGj4wh9S6kpJDyw__vscode-1768323697929"
+                }
+              ],
+              "toolInputRetry": 0,
+              "id": "72759d8a-fe48-4c9b-ae17-82c11c7396f0"
+            },
+            {
+              "response": "1. Confirm the Copilot / Copilot Chat extensions are installed and enabled; search the marketplace for \"github copilot-chat\".\n```json\n[\n\t{\n\t\t\"type\": \"command\",\n\t\t\"details\": {\n\t\t\t\"key\": \"workbench.extensions.search\",\n\t\t\t\"value\": \"github copilot-chat\"\n\t\t}\n\t}\n]\n```\n\n2. Try the \"Export All as Archive...\" command (exports prompt archive). If it’s missing, run it from the Command Palette.\n```json\n[\n\t{\n\t\t\"type\": \"command\",\n\t\t\"details\": {\n\t\t\t\"key\": \"github.copilot.chat.debug.exportPromptArchive\"\n\t\t}\n\t}\n]\n```\n\n3. If the export command still doesn't appear, enable the Copilot debug command feature (some export/debug commands are behind this setting).\n```json\n[\n\t{\n\t\t\"type\": \"setting\",\n\t\t\"details\": {\n\t\t\t\"key\": \"github.copilot.chat.copilotDebugCommand.enabled\",\n\t\t\t\"value\": \"true\"\n\t\t}\n\t}\n]\n```\n\n4. To export a single chat as JSON, use the built-in chat export command.\n```json\n[\n\t{\n\t\t\"type\": \"command\",\n\t\t\"details\": {\n\t\t\t\"key\": \"workbench.action.chat.export\"\n\t\t}\n\t}\n]\n```\n\n5. If enabling the setting and running the commands didn’t help: update/reload the Copilot extensions, restart VS Code, and try the commands again. If needed, search the marketplace for Copilot-related extensions to reinstall or check changelogs.\n```json\n[\n\t{\n\t\t\"type\": \"command\",\n\t\t\"details\": {\n\t\t\t\"key\": \"workbench.extensions.search\",\n\t\t\t\"value\": \"GitHub Copilot, GitHub Copilot Chat\"\n\t\t}\n\t}\n]\n```\n\n```vscode-extensions\ngithub.copilot,github.copilot-chat\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "93b4734a-cdcd-4545-91e4-953a85f33ddb"
+            }
+          ],
+          "toolCallResults": {
+            "call_T8FtPrr1bzGj4wh9S6kpJDyw__vscode-1768323697929": {
+              "$mid": 20,
+              "content": [
+                {
+                  "$mid": 21,
+                  "value": "Here are the list of extensions:\n[{\"id\":\"github.copilot\",\"name\":\"GitHub Copilot\",\"description\":\"Your AI pair programmer\",\"installed\":true,\"installCount\":67357065,\"rating\":4.1133527755737305,\"categories\":[\"AI\",\"Chat\",\"Programming Languages\",\"Machine Learning\"],\"tags\":[\"__web_extension\",\"ai\",\"autocomplete\",\"c#\",\"c++\",\"code-referencing\",\"codex\",\"co-pilot\",\"documentation\",\"go\",\"golang\",\"intellisense\",\"java\",\"javascript\",\"keybindings\",\"kotlin\",\"openai\",\"php\",\"pilot\",\"python\",\"refactor\",\"ruby\",\"snippets\",\"typescript\"]},{\"id\":\"github.copilot-chat\",\"name\":\"GitHub Copilot Chat\",\"description\":\"AI chat features powered by Copilot\",\"installed\":true,\"installCount\":56309601,\"rating\":3.6717171669006348,\"categories\":[\"AI\",\"Chat\",\"Programming Languages\",\"Machine Learning\"],\"tags\":[\"__ext_copilotmd\",\"ai\",\"autocomplete\",\"c#\",\"c++\",\"chat-participant\",\"codex\",\"co-pilot\",\"debuggers\",\"documentation\",\"go\",\"golang\",\"ignore\",\"intellisense\",\"java\",\"javascript\",\"json\",\"keybindings\",\"kotlin\",\"language-models\",\"language-model-tools\",\"markdown\",\"openai\",\"php\",\"pilot\",\"python\",\"refactor\",\"ruby\",\"snippets\",\"tools\",\"typescript\"]},{\"id\":\"continue.continue\",\"name\":\"Continue - open-source AI code agent\",\"description\":\"The leading open-source AI code agent\",\"installed\":false,\"installCount\":1967985,\"rating\":3.7863247394561768,\"categories\":[\"Programming Languages\",\"Snippets\",\"Machine Learning\",\"Education\",\"AI\",\"Chat\"],\"tags\":[\"__ext_prompt\",\"ai\",\"chatgpt\",\"claude\",\"cline\",\"codestral\",\"copilot\",\"github\",\"json\",\"jsonc\",\"keybindings\",\"mistral\",\"Prompt Language\",\"promptLanguage\",\"roo\"]},{\"id\":\"ms-azuretools.vscode-azure-github-copilot\",\"name\":\"GitHub Copilot for Azure\",\"description\":\"GitHub Copilot for Azure is the @azure extension. It's designed to help streamline the process of developing for Azure. You can ask @azure questions about Azure services or get help with tasks related to Azure and developing for Azure, all from within Visual Studio Code.\",\"installed\":false,\"installCount\":955419,\"rating\":3.6666667461395264,\"categories\":[\"Azure\",\"AI\",\"Chat\"],\"tags\":[\"agent\",\"Azure\",\"chat\",\"chat-participant\",\"copilot\",\"github-copilot\",\"language-model-tools\",\"tools\"]},{\"id\":\"vscjava.migrate-java-to-azure\",\"name\":\"GitHub Copilot app modernization\",\"description\":\"Upgrade and migrate your applications to Azure\",\"installed\":false,\"installCount\":614109,\"rating\":1.807692289352417,\"categories\":[\"AI\",\"Chat\"],\"tags\":[\"csharp\",\"java\",\"typescript\"]},{\"id\":\"intellsmi.comment-translate\",\"name\":\"Comment Translate\",\"description\":\"This extension helps developers translate comments, strings, code hints, error messages, and variable names in their code.\",\"installed\":false,\"installCount\":601769,\"rating\":4.868852615356445,\"categories\":[\"AI\",\"Chat\"],\"tags\":[\"comment\",\"GitHub Copilot Chat Participant\",\"google translate\",\"hover\",\"keybindings\",\"translate\",\"注释\",\"翻訳\",\"翻译\"]},{\"id\":\"vscjava.vscode-java-upgrade\",\"name\":\"GitHub Copilot app modernization - upgrade for Java\",\"description\":\"Upgrade Java project with GitHub Copilot\",\"installed\":false,\"installCount\":593477,\"rating\":2.066666603088379,\"categories\":[\"AI\",\"Chat\"],\"tags\":[\"java\",\"language-model-tools\",\"tools\"]},{\"id\":\"sixth.sixth-ai\",\"name\":\"Claude Opus 4.5, GPT-5.2, Gemini-3.0, ChatGPT, Copilot, Cursor AI, Codex and Cline, AI Copilot, AI Agents and Debugger, Code Assistants, Code Chat, Code Generator, Code Completion, Autocomplete, Gener\",\"description\":\"Claude 4, GPT-5, DeepSeek R1, AI Coding Assistant is a lightweight for helping developers automate all the boring stuff like writing code, real-time code completion, debugging, auto generating doc string and many more. Trusted by 100K+ devs from Amazon, Apple, Google, & more. Offers all the same fea\",\"installed\":false,\"installCount\":209426,\"rating\":3.4814815521240234,\"categories\":[\"Programming Languages\",\"Snippets\",\"Debuggers\",\"Extension Packs\",\"SCM Providers\",\"Machine Learning\",\"Visualization\",\"Education\",\"Testing\",\"AI\",\"Chat\"],\"tags\":[\"Agent\",\"Agentic\",\"ai\",\"AI Agent\",\"Algorithm\",\"Alibaba\",\"Amazon\",\"Amazon CodeWhisperer\",\"Amazon Nova\",\"Amazon Nova Lite\",\"Amazon Nova Micro\",\"Amazon Nova Premier\",\"Amazon Nova Pro\",\"amazon.nova-lite\",\"amazon.nova-micro\",\"amazon.nova-premier\",\"amazon.nova-pro\",\"analysis\",\"Anthropic\",\"antigravity\",\"anti-gravity\",\"API\",\"AskSage\",\"assistant\",\"atlassian\",\"autocomplete\",\"Azure\",\"backend\",\"BARD\",\"base44\",\"bash\",\"Blackbox AI\",\"Bootstrap\",\"bot\",\"bug\",\"Bug Finder\",\"Bug Fix\",\"Bug Fixing\",\"Bug Fixing AI\",\"build a website\",\"build an app\",\"ByteDance\",\"c\",\"c#\",\"c++\",\"cc\",\"Cerebras\",\"chat\",\"ChatGPT\",\"ChatGpt-4o\",\"Cheap Alternative to Amazon CodeWhisperer\",\"Cheap Alternative to Blackbox\",\"Cheap Alternative to Blackbox AI\",\"Cheap Alternative to CodeWhisperer\",\"Cheap Alternative to Copilot\",\"Cheap Alternative to Cursor\",\"Cheap Alternative to Cursor AI\",\"Cheap Alternative to Gemini\",\"Cheap Alternative to Github Copilot\",\"Cheap Alternative to Mistral AI\",\"Cheap Alternative to Tabnine\",\"Cheap Alternative to Windsurf\",\"Claude\",\"Claude 2.0\",\"Claude 2.1\",\"Claude 3 Opus\",\"claude 3 sonnet\",\"claude 3 sonnet beta\",\"claude 3.5 haiku\",\"claude 3.5 sonnet\",\"claude 3.5 sonnet beta\",\"Claude 3.7\",\"Claude 3.7 sonnet\",\"Claude 4\",\"Claude 4.5 Opus\",\"Claude code\",\"Claude Coder\",\"Claude Opus\",\"claude opus 4\",\"claude opus 4.5\",\"Claude Sonnet 4\",\"claude sonnet4\",\"claude-2.0\",\"claude-2.1\",\"claude-3.5-haiku\",\"claude-3.5-sonnet\",\"claude-3.5-sonnet-beta\",\"claude-3.7-sonnet\",\"claude-3-opus\",\"claude-3-sonnet\",\"claude-3-sonnet-beta\",\"claude-4\",\"Claude-4.5-opus\",\"claude-code\",\"claude-coder\",\"claude-opus-4\",\"Claude-opus-4.5\",\"claude-sonnet-4\",\"cli\",\"Cline\",\"Cline AI\",\"Cline AI Agent\",\"Cline AI Assistant\",\"Cline AI Autocomplete\",\"Cline AI Completion\",\"Cluade 3 Opus\",\"cluade 3.5 haiku\",\"cluade 3.5 sonnet\",\"cluade 3.7 sonnet\",\"cluade 4\",\"Cluade code\",\"Cluade coder\",\"Cluade Opus\",\"cluade opus 4\",\"Cluade opus 4.5\",\"cluade sonnet 4\",\"cluade-3.5-haiku\",\"cluade-3.5-sonnet\",\"cluade-3.7-sonnet\",\"cluade-3-opus\",\"cluade-4\",\"Cluade-4.5-opus\",\"cluade-code\",\"Cluade-coder\",\"cluade-opus-4\",\"Cluade-opus-4.5\",\"cluade-sonnet-4\",\"code assistant\",\"code chat\",\"code completion\",\"code Copilot\",\"Code debugger\",\"code hint\",\"code reviewer\",\"codecompletion\",\"code-coverage\",\"code-debugger\",\"codegen\",\"codeGPT\",\"codeGPT AI\",\"codeGPT AI Agent\",\"codeGPT AI Assistant\",\"codeGPT AI Autocomplete\",\"codeGPT AI Completion\",\"code-integrity\",\"code-recommendation\",\"Codestral\",\"codesuggestion\",\"CodeWhisperer\",\"codex\",\"Coding Assistant\",\"Cohere\",\"Composer\",\"contentassist\",\"Context7\",\"Copilot\",\"co-pilot\",\"cpp\",\"csharp\",\"css\",\"Cursor\",\"Cursor AI\",\"CVE\",\"CWE\",\"cybersecurity\",\"DALL.E\",\"DALLE\",\"Data structure\",\"database\",\"Debugger\",\"debuggers\",\"DeepSeek\",\"DeepSeek AI\",\"DeepSeek AI Agent\",\"DeepSeek AI Assistant\",\"DeepSeek AI Autocomplete\",\"DeepSeek AI Completion\",\"deepseek r1\",\"Deployment\",\"Design\",\"Design Pattern\",\"Design Patterns\",\"Design Patterns in C++\",\"developertools\",\"Devin AI\",\"devstral small\",\"devstral-small\",\"documentation\",\"domination\",\"doubao\",\"doubao 1.5 pro\",\"doubao-1.5-pro\",\"Duet\",\"education\",\"fast\",\"Figma\",\"file system\",\"File-System\",\"Fireworks\",\"Framework\",\"frontend\",\"Gemini\",\"gemini 1.5 flash\",\"Gemini 1.5flash\",\"gemini 2.5 flash\",\"Gemini 2.5 Flash Lite\",\"Gemini 2.5 pro\",\"Gemini 2.5flash\",\"Gemini 2.5flash lite\",\"Gemini 2.5Pro\",\"Gemini 2.flash lite\",\"gemini 3\",\"gemini 3.0\",\"Gemini1.5 flash\",\"Gemini-1.5-flash\",\"Gemini2.5 flash\",\"Gemini2.5 flash lite\",\"Gemini2.5 Pro\",\"Gemini-2.5-flash\",\"Gemini-2.5-flash-lite\",\"Gemini-2.5-pro\",\"gemini-3\",\"gemini-3.0\",\"gemini-3-flash\",\"gemini-3-pro\",\"genai\",\"Git\",\"Git tools\",\"Github\",\"Github Copilot\",\"go\",\"golang\",\"Google\",\"gork 4\",\"gork-3\",\"gork-3-beta\",\"gork-3-fast\",\"gork-3-fast-beta\",\"gork-3-mini\",\"gork-3-mini-beta\",\"gork4\",\"gork-4\",\"GPT\",\"gpt 4.0\",\"Gpt 4.1\",\"gpt 4.1 nano\",\"gpt 4.5\",\"gpt 4.5 preview\",\"gpt 5\",\"GPT 5.1\",\"GPT 5.2\",\"GPT3\",\"GPT3.5-turbo\",\"GPT3-turbo\",\"GPT4\",\"gpt-4.1\",\"gpt-4.1.-nano\",\"gpt-4.1-mini\",\"gpt-4.5-preview\",\"GPT40\",\"GPT4-o\",\"GPT4-turbo\",\"GPT5\",\"GPT-5\",\"gpt-5 chat\",\"GPT-5.1\",\"GPT-5.2\",\"GPT-5-mini\",\"GPT5-mini\",\"gpt-5-nano\",\"GPTs\",\"grok 3\",\"grok 3 beta\",\"grok 3 fast\",\"grok 3 fast beta\",\"grok 3 mini\",\"grok 3 mini beta\",\"grok 4\",\"grok beta\",\"Grok code fast\",\"Grok Code Fast 1\",\"grok vision beta\",\"grok-3\",\"grok-3-beta\",\"grok-3-fast\",\"grok-3-fast-beta\",\"grok-3-mini\",\"grok-3-mini-beta\",\"grok4\",\"grok-4\",\"grok-beta\",\"grok-code\",\"grok-code-fast\",\"grok-code-fast-1\",\"grok-vision-beta\",\"Grop 4\",\"groq\",\"groq 4\",\"groq-4\",\"haiku\",\"haskell\",\"highlighter\",\"highlighting\",\"hinting\",\"how to design a website\",\"html\",\"Http\",\"Https\",\"HuggingFace\",\"instruct\",\"intellicode\",\"intellisense\",\"interactive\",\"java\",\"javascript\",\"json\",\"jsonc\",\"julia\",\"jupyter\",\"keybindings\",\"kimi\",\"kimi-thinking\",\"kite\",\"kotlin\",\"Langchain\",\"Languages\",\"learn\",\"Learning\",\"Linter\",\"Linux\",\"litellm\",\"llama 3.1\",\"llama-3.1\",\"llama-4-maverick\",\"LLM\",\"LM Studio\",\"Lovable\",\"lua\",\"Machine learning\",\"magic ui\",\"Manus AI\",\"MCP\",\"MCP Server\",\"Meta\",\"meta llama\",\"Meta-Llama\",\"meta-llama-3.1\",\"method-completetion\",\"ministral\",\"Mistral\",\"Mistral AI\",\"Mistral large\",\"Mistral Small\",\"mistral-large\",\"mistral-small\",\"Moonshot\",\"Nebius\",\"Nebius AI Studio\",\"nebius-ai-studio\",\"nebus ai studio\",\"node\",\"node.js\",\"Nomic\",\"Notion\",\"o1\",\"o1 mini\",\"o1 preview\",\"o1 preview api\",\"o1-mini\",\"o1-preview\",\"o3\",\"o3 preview\",\"o3 pro\",\"o3-pro\",\"o4 mini\",\"o4-mini\",\"ocaml\",\"Ollama\",\"OpenAI\",\"openai codex\",\"open-ai codex\",\"openai-codex\",\"Operating system\",\"Opus\",\"oss\",\"OWASP\",\"Pair Programmer\",\"pixtral large\",\"pixtral-large\",\"Programming Languages\",\"Prompt Language\",\"promptLanguage\",\"python\",\"Qwen\",\"Qwen 2.5 Code\",\"qwen 2.5 coder\",\"Qwen AI\",\"Qwen AI Agent\",\"Qwen AI Assistant\",\"Qwen AI Autocomplete\",\"Qwen AI Completion\",\"Qwen Max\",\"Qwen max Latest\",\"Qwen plus\",\"Qwen Plus Latest\",\"qwen turbo\",\"Qwen Turbo Latest\",\"qwen-2.5-coder\",\"Qwen3\",\"qwen-3\",\"qwen-max\",\"qwen-max-latest\",\"qwen-plus\",\"qwen-plus-latest\",\"qwen-turbo\",\"qwen-turbo-latest\",\"qwen-v1\",\"qwen-v1-max\",\"react\",\"refeactor\",\"Requesty\",\"ruby\",\"rust\",\"SambaNova\",\"Same\",\"same.dev\",\"Same.new\",\"Sequencial thinking\",\"Sequentiak Thinking\",\"snippets\",\"sonnet\",\"sonnet AI\",\"sonnet AI Agent\",\"sonnet AI Assistant\",\"sonnet AI Autocomplete\",\"sonnet AI Completion\",\"sql\",\"SQL Injection\",\"sqlite\",\"Superbase\",\"swift\",\"syntax\",\"syntax-checker\",\"Tabnine\",\"Text editor\",\"together\",\"Trae AI\",\"trae-ai\",\"tutorial\",\"typescript\",\"Voyage AI\",\"VS Code LM API\",\"vscode lm api\",\"vs-code-lm-api\",\"web design\",\"windsurf\",\"Windsurf AI\",\"Windsurf AI Agent\",\"Windsurf AI Assistant\",\"Windsurf AI Autocomplete\",\"Windsurf AI Completion\",\"xAI\",\"XSS\"]},{\"id\":\"kodu-ai.claude-dev-experimental\",\"name\":\"Azad Coder (GPT 5 & Claude)\",\"description\":\"Azad Coder: Your AI pair programmer in VSCode. Powered by Anthropic's Claude and GPT 5 !, it assists both beginners and pros in coding, debugging, and more. Create/edit files and execute commands with AI guidance. Perfect for no-coders to senior devs. Enjoy free credits to supercharge your coding ex\",\"installed\":false,\"installCount\":117794,\"rating\":4.971372604370117,\"categories\":[\"Programming Languages\",\"Snippets\",\"Machine Learning\",\"Education\",\"AI\",\"Chat\"],\"tags\":[\"agentic\",\"AI\",\"aider\",\"anthropic ai\",\"automation\",\"autonomous coding\",\"chatgpt\",\"Claude\",\"claude dev\",\"code completion\",\"code with claude\",\"codegpt\",\"codestrall\",\"coding agent\",\"coding assistant\",\"copilot\",\"github\",\"json\",\"jsonc\",\"keybindings\",\"llama\",\"mistral\",\"no code ai\",\"no-code\",\"productivity\",\"sonnet\"]},{\"id\":\"ms-dotnettools.vscode-dotnet-modernize\",\"name\":\"GitHub Copilot app modernization for .NET\",\"description\":\"GitHub Copilot app modernization for .NET is a public preview AI-powered experience that helps you bring your .NET applications to the latest version quicker and more confidently than ever before. Powered by GitHub Copilot and Agent Mode, it serves as an intelligent upgrade companion that understand\",\"installed\":false,\"installCount\":76944,\"rating\":5,\"categories\":[\"AI\",\"Chat\"],\"tags\":[\".NET\",\"agent\",\"chat\",\"copilot\",\"csharp\",\"Upgrade\"]},{\"id\":\"mongodb.mongodb-vscode\",\"name\":\"MongoDB for VS Code\",\"description\":\"Connect to MongoDB and Atlas directly from your VS Code environment, navigate your databases and collections, inspect your schema and use playgrounds to prototype queries and aggregations.\",\"installed\":false,\"installCount\":2791077,\"rating\":4.452381134033203,\"categories\":[\"Programming Languages\",\"Snippets\",\"Data Science\",\"AI\",\"Chat\"],\"tags\":[\"__ext_tf\",\"chat-participant\",\"copilot\",\"Database\",\"Databases\",\"javascript\",\"json\",\"keybindings\",\"MongoDB\",\"MongoDB Atlas\",\"MQL\",\"plaintext\",\"snippet\",\"terraform\"]},{\"id\":\"keploy.keployio\",\"name\":\"Keploy: AI Testing Assistant for Developers – Supercharge Unit, Integration, and API Testing in Python, JavaScript, TypeScript, Java, PHP, Go, and More\",\"description\":\"Keploy: AI Testing Assistant for Developers helps with unit, integration, and API testing in Python, JavaScript, TypeScript, Java, PHP, Go, and more. It simplifies test creation and execution directly in Visual Studio Code, making testing easier and more efficient for developers.\",\"installed\":false,\"installCount\":1114732,\"rating\":4.949999809265137,\"categories\":[\"Programming Languages\",\"Snippets\",\"Linters\",\"Debuggers\",\"Formatters\",\"Extension Packs\",\"Data Science\",\"Machine Learning\",\"Education\",\"Testing\",\"AI\",\"Chat\"],\"tags\":[\"__sponsor_extension\",\"AI\",\"aiassistant\",\"AI-assisted\",\"aicodesnippets\",\"AI-powered\",\"analysis\",\"anthropic\",\"assist\",\"assistant\",\"autocomplete\",\"automated\",\"bash\",\"bot\",\"c\",\"chat\",\"chatbot\",\"chatgpt\",\"claude\",\"code\",\"codecompletion\",\"code-coverage\",\"codegen\",\"code-integrity\",\"codesuggestion\",\"coding\",\"completion\",\"content\",\"contentassist\",\"copilot\",\"coverage\",\"cpp\",\"csharp\",\"css\",\"developertools\",\"docstring\",\"documentation\",\"gemini\",\"generate\",\"generation\",\"generative-ai\",\"git\",\"go\",\"golang\",\"gpt-3\",\"gpt-4\",\"haskell\",\"hinting\",\"html\",\"ilm\",\"integrity\",\"intellicode\",\"intellisense\",\"java\",\"javascript\",\"julia\",\"jupyter\",\"keybindings\",\"kite\",\"llama\",\"lua\",\"method\",\"model\",\"node\",\"nodejs\",\"objectivec\",\"objective-c\",\"ocaml\",\"openai\",\"php\",\"prediction\",\"python\",\"React\",\"Refactor\",\"refactoring\",\"ruby\",\"rust\",\"Snippets\",\"suggestion\",\"swift\",\"tags\",\"test\",\"testing\",\"typescript\",\"typescriptreact\",\"unit\",\"unit-test\",\"unit-test-generation\",\"unit-test-generation-cli\",\"unit-test-generation-cli-tool\",\"unit-testing\"]},{\"id\":\"augment.vscode-augment\",\"name\":\"Augment Code: AI Coding Agent for JavaScript, Go, TypeScript, Python & more\",\"description\":\"Augment is an AI copilot with a superior context engine and agents that truly understand your codebase—from a single line to 100M lines. Tackle complex architectures and legacy systems with reliable answers, context-aware code actions, and instant comprehension.\",\"installed\":false,\"installCount\":679957,\"rating\":3.6781249046325684,\"categories\":[\"Programming Languages\",\"Snippets\",\"Machine Learning\",\"AI\",\"Chat\"],\"tags\":[\"agents\",\"ai\",\"ai agents\",\"artificial intelligence\",\"assistant\",\"autocomplete\",\"c\",\"c#\",\"c++\",\"chat\",\"code completion\",\"coding assistant\",\"copilot\",\"css\",\"go\",\"html\",\"intellisense\",\"java\",\"javascript\",\"keybindings\",\"mcp\",\"node.js\",\"pair programming\",\"php\",\"python\",\"react\",\"remote agents\",\"ruby\",\"rust\",\"swift\",\"typescript\"]},{\"id\":\"kilocode.kilo-code\",\"name\":\"Kilo Code: AI Coding Agent, Copilot, and Autocomplete\",\"description\":\"Open Source AI coding assistant for planning, building, and fixing code.\",\"installed\":false,\"installCount\":622882,\"rating\":4.514925479888916,\"categories\":[\"Programming Languages\",\"Snippets\",\"Education\",\"Testing\",\"AI\",\"Chat\"],\"tags\":[\"agent\",\"ai\",\"autonomous\",\"chatgpt\",\"claude\",\"coding\",\"dev\",\"keybindings\",\"kilo\",\"Kilo Code\",\"kilocode\",\"llama\",\"mcp\",\"openrouter\",\"sonnet\"]},{\"id\":\"ms-azuretools.vscode-azure-mcp-server\",\"name\":\"Azure MCP Server\",\"description\":\"Provides Model Context Protocol (MCP) integration and tooling for Azure in Visual Studio Code.\",\"installed\":false,\"installCount\":409953,\"rating\":5,\"categories\":[\"Extension Packs\",\"Azure\",\"AI\",\"Chat\"],\"tags\":[\"agent\",\"ai\",\"azure\",\"chat\",\"copilot\",\"language-model-tools\",\"mcp\",\"model context protocol\"]},{\"id\":\"supermaven.supermaven\",\"name\":\"Supermaven\",\"description\":\"The fastest copilot.\",\"installed\":false,\"installCount\":353239,\"rating\":3.7727272510528564,\"categories\":[\"Programming Languages\",\"Snippets\",\"Machine Learning\",\"AI\",\"Chat\"],\"tags\":[\"ai\",\"anthropic\",\"autocomplete\",\"bash\",\"c\",\"chat\",\"chatgpt\",\"claude\",\"code completion\",\"copilot\",\"cpp\",\"csharp\",\"css\",\"dart\",\"elixir\",\"erlang\",\"go\",\"intellicode\",\"intellisense\",\"java\",\"javascript\",\"json\",\"keybindings\",\"kotlin\",\"lua\",\"markdown\",\"maven\",\"openai\",\"php\",\"python\",\"ruby\",\"rust\",\"scala\",\"shell\",\"sonnet\",\"sql\",\"super\",\"swift\",\"typescript\",\"yaml\"]}]\n. Important: Use the following format to display extensions to the user because there is a renderer available to parse these extensions in this format and display them with all details. So, do not describe about the extensions to the user.\n```vscode-extensions\nextensionId1,extensionId2\n```\n."
+                }
+              ]
+            }
+          },
+          "modelMessageId": "67875e5f-2b0e-4225-9158-858852a8dded",
+          "responseId": "495bdbe6-366a-459e-a391-3ddb9f1758ec",
+          "sessionId": "cf97e295-aebc-4f5e-ba3e-ddbc6d180b39",
+          "agentId": "github.copilot.vscode"
+        },
+        "details": "GPT-5 mini • 0x"
+      },
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.vscode",
+        "description": "Ask questions about VS Code",
+        "metadata": {
+          "sampleRequest": "What is the command to open the integrated terminal?",
+          "themeIcon": {
+            "id": "vscode"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "vscode",
+        "fullName": "VS Code",
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask",
+          "edit"
+        ],
+        "slashCommands": [
+          {
+            "name": "search",
+            "description": "Generate query parameters for workspace search",
+            "sampleRequest": "Search for 'foo' in all files under my 'src' directory"
+          },
+          {
+            "name": "startDebugging",
+            "description": "Generate launch config and start debugging in VS Code (Experimental)",
+            "sampleRequest": "Attach to node app at port 9229",
+            "when": "config.github.copilot.chat.startDebugging.enabled"
+          }
+        ],
+        "disambiguation": [
+          {
+            "category": "vscode_configuration_questions",
+            "description": "The user wants to learn about, use, or configure the Visual Studio Code. Use this category if the users question is specifically about commands, settings, keybindings, extensions and other features available in Visual Studio Code. Do not use this category to answer questions about generating code or creating new projects including Visual Studio Code extensions.",
+            "examples": [
+              "Switch to light mode.",
+              "Keyboard shortcut to toggle terminal visibility.",
+              "Settings to enable minimap.",
+              "Whats new in the latest release?"
+            ]
+          },
+          {
+            "category": "configure_python_environment",
+            "description": "The user wants to set up their Python environment.",
+            "examples": [
+              "Create a virtual environment for my project."
+            ]
+          }
+        ]
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timestamp": 1768329267410,
+      "editedFileEvents": [
+        {
+          "eventKind": 1,
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/home/avishnya/Documents/W26/846/vibe-code/CS846_Twitter-like/microblogging-app/src/server/app.ts",
+            "external": "file:///home/avishnya/Documents/W26/846/vibe-code/CS846_Twitter-like/microblogging-app/src/server/app.ts",
+            "path": "/home/avishnya/Documents/W26/846/vibe-code/CS846_Twitter-like/microblogging-app/src/server/app.ts",
+            "scheme": "file"
+          }
+        }
+      ],
+      "modelId": "copilot/gpt-5-mini"
+    }
+  ]
+}

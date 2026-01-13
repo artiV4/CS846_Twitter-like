@@ -1,0 +1,17 @@
+../client/components/Feed.tsx(4,39): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+../client/components/Profile.tsx(31,23): error TS2339: Property 'username' does not exist on type 'never'.
+../client/components/Profile.tsx(35,35): error TS2339: Property 'id' does not exist on type 'never'.
+../client/components/Profile.tsx(36,34): error TS2339: Property 'content' does not exist on type 'never'.
+../client/components/Profile.tsx(37,41): error TS2339: Property 'likes' does not exist on type 'never'.
+../client/pages/UserProfile.tsx(33,22): error TS2322: Type '{ user: never; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'user' does not exist on type 'IntrinsicAttributes'.
+../client/pages/UserProfile.tsx(34,23): error TS2339: Property 'username' does not exist on type 'never'.
+../client/pages/UserProfile.tsx(37,35): error TS2339: Property 'id' does not exist on type 'never'.
+../client/pages/UserProfile.tsx(38,36): error TS2339: Property 'content' does not exist on type 'never'.
+../client/pages/UserProfile.tsx(39,43): error TS2339: Property 'likes' does not exist on type 'never'.
+middlewares/auth.ts(18,13): error TS2551: Property 'userId' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'. Did you mean 'user'?
+routes/users.ts(2,10): error TS2614: Module '"../controllers/usersController"' has no exported member 'UsersController'. Did you mean to use 'import UsersController from "../controllers/usersController"' instead?
+services/authService.ts(10,25): error TS2693: 'User' only refers to a type, but is being used as a value here.
+services/authService.ts(16,24): error TS2693: 'User' only refers to a type, but is being used as a value here.
+services/postService.ts(35,27): error TS2345: Argument of type '{ id: string; content: string; userId: string; }' is not assignable to parameter of type 'Post'.
+  Type '{ id: string; content: string; userId: string; }' is missing the following properties from type 'Post': likes, replies

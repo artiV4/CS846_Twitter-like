@@ -1,0 +1,36 @@
+../client/app.tsx(3,42): error TS2305: Module '"react-router-dom"' has no exported member 'Switch'.
+../client/app.tsx(13,33): error TS2322: Type '{ path: string; exact: true; component: () => Element; }' is not assignable to type 'IntrinsicAttributes & RouteProps'.
+  Property 'exact' does not exist on type 'IntrinsicAttributes & RouteProps'.
+../client/app.tsx(14,38): error TS2322: Type '{ path: string; component: FC<{}>; }' is not assignable to type 'IntrinsicAttributes & RouteProps'.
+  Property 'component' does not exist on type 'IntrinsicAttributes & RouteProps'. Did you mean 'Component'?
+../client/app.tsx(15,47): error TS2322: Type '{ path: string; component: () => Element; }' is not assignable to type 'IntrinsicAttributes & RouteProps'.
+  Property 'component' does not exist on type 'IntrinsicAttributes & RouteProps'. Did you mean 'Component'?
+../client/app.tsx(21,10): error TS2339: Property 'render' does not exist on type 'typeof import("/home/avishnya/Documents/W26/846/vibe-code/CS846_Twitter-like/microblogging-app/node_modules/@types/react-dom/index")'.
+../client/components/Feed.tsx(24,33): error TS2339: Property 'id' does not exist on type 'never'.
+../client/components/Feed.tsx(24,37): error TS2322: Type '{ key: any; post: never; }' is not assignable to type 'IntrinsicAttributes & PostProps'.
+  Property 'post' does not exist on type 'IntrinsicAttributes & PostProps'.
+../client/components/Profile.tsx(31,23): error TS2339: Property 'username' does not exist on type 'never'.
+../client/components/Profile.tsx(35,35): error TS2339: Property 'id' does not exist on type 'never'.
+../client/components/Profile.tsx(36,34): error TS2339: Property 'content' does not exist on type 'never'.
+../client/components/Profile.tsx(37,41): error TS2339: Property 'likes' does not exist on type 'never'.
+../client/pages/Home.tsx(24,19): error TS2322: Type '{ posts: never[]; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'posts' does not exist on type 'IntrinsicAttributes'.
+../client/pages/Login.tsx(2,10): error TS2305: Module '"react-router-dom"' has no exported member 'useHistory'.
+../client/pages/Login.tsx(31,22): error TS18046: 'err' is of type 'unknown'.
+../client/pages/UserProfile.tsx(33,22): error TS2322: Type '{ user: never; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'user' does not exist on type 'IntrinsicAttributes'.
+../client/pages/UserProfile.tsx(34,23): error TS2339: Property 'username' does not exist on type 'never'.
+../client/pages/UserProfile.tsx(37,35): error TS2339: Property 'id' does not exist on type 'never'.
+../client/pages/UserProfile.tsx(38,36): error TS2339: Property 'content' does not exist on type 'never'.
+../client/pages/UserProfile.tsx(39,43): error TS2339: Property 'likes' does not exist on type 'never'.
+controllers/usersController.ts(2,22): error TS7006: Parameter 'req' implicitly has an 'any' type.
+controllers/usersController.ts(2,27): error TS7006: Parameter 'res' implicitly has an 'any' type.
+controllers/usersController.ts(6,21): error TS7006: Parameter 'req' implicitly has an 'any' type.
+controllers/usersController.ts(6,26): error TS7006: Parameter 'res' implicitly has an 'any' type.
+controllers/usersController.ts(10,26): error TS7006: Parameter 'req' implicitly has an 'any' type.
+controllers/usersController.ts(10,31): error TS7006: Parameter 'res' implicitly has an 'any' type.
+middlewares/auth.ts(18,13): error TS2551: Property 'userId' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'. Did you mean 'user'?
+services/authService.ts(10,25): error TS2693: 'User' only refers to a type, but is being used as a value here.
+services/authService.ts(16,24): error TS2693: 'User' only refers to a type, but is being used as a value here.
+services/postService.ts(35,27): error TS2345: Argument of type '{ id: string; content: string; userId: string; }' is not assignable to parameter of type 'Post'.
+  Type '{ id: string; content: string; userId: string; }' is missing the following properties from type 'Post': likes, replies
